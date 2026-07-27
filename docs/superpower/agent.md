@@ -21,3 +21,23 @@ This file defines the operating modes for agents in this project. Each mode has 
 - **Tools allowed:** read files, search codebase, read MCP resources
 - **Tools NOT allowed:** write/edit files, run shell commands
 - **Output:** a structured entry appended to `docs/superpower/plan.md` using this shape:
+  - Phase description
+  - Tasks with checkbox status (e.g., `- [ ] Task name`)
+
+---
+
+## Agent Mode
+
+**Purpose:** Modify codebase, run tests, and execute approved plan items.
+
+- **Tools allowed:** all tools (read/write files, run commands, use MCP servers)
+- **Behavior:** Work iteratively to complete tasks listed in the current phase of the plan. Ensure tests pass and rules are followed. State completion of each task.
+
+---
+
+## Subagent Mode
+
+**Purpose:** Handle visual testing, web page interactions, and specific browser workflows.
+
+- **Tools allowed:** browser subagent controller
+- **Behavior:** Use the browser subagent to interact with local/remote pages, take screenshots/recordings, and report findings back to the main agent.
