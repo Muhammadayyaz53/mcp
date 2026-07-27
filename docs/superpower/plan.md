@@ -1,6 +1,8 @@
 # Project Plan
 
 ## Phase 1: Project setup
+
+- [ ] Task 1.1: Verify Copilot reads docs/superpower correctly
 - [x] Task 1.1: Create docs/superpower folder structure
 - [x] Task 1.2: Configure MCP servers
   - [x] Subtask: Add first MCP server to .agents/mcp_config.json
