@@ -1,6 +1,6 @@
-# Revnix MCP & Superpower Agent Ecosystem
+#  MCP & Superpower Agent Ecosystem
 
-Welcome to the **Revnix MCP & Superpower Agent** repository. This project showcases a clean integration of the **Model Context Protocol (MCP)** combined with a structured agent automation system ("Superpower Agent") and a premium landing page.
+Welcome to the **MCP & Superpower Agent** repository. This project showcases a clean integration of the **Model Context Protocol (MCP)** combined with a structured agent automation system ("Superpower Agent") and a premium landing page.
 
 ---
 
